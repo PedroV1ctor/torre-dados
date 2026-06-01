@@ -1,0 +1,4 @@
+/* Default shadcn theme */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

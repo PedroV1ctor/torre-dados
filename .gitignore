@@ -1,0 +1,54 @@
+# Expo
+.expo/
+.expo-shared/
+dist/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# React Native
+node_modules/
+.env
+.env.local
+.env.*.local
+coverage/
+.nyc_output/
+.gradle
+local.properties
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+*.sublime-workspace
+*.sublime-project
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Testing
+__tests__/coverage/
+.jest/
+
+# Build outputs
+build/
+.react-native-packager-cache
+
+# Sensitive files
+.env.production
+.env.development
+secrets.json
+firebase-key.json
